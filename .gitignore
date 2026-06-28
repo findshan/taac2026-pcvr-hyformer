@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual envs
+venv/
+.venv/
+env/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Data & artifacts (never commit)
+data/
+*.parquet
+*.csv
+*.tsv
+schema.json
+
+# Checkpoints / logs
+ckpts/
+checkpoints/
+logs/
+runs/
+*.pt
+*.bin
+*.ckpt
+events.out.tfevents.*
+
+# Local config
+.env
+*.local
